@@ -445,25 +445,18 @@ Industrial AI / Machine Learning Project
 
 CCPP/
 
-â”œâ”€â”€ config/       # Project configuration
+CCPP/
+|-- config/           # Project configuration
+|-- dashboard/     # Streamlit dashboard and API client
+|-- data/               # Project datasets
+|-- k8s/                 # Kubernetes deployment manifests
+|-- models/           # Trained machine learning models
+|-- reports/         # Analysis and project reports
+|-- scripts/         # Utility and execution scripts
+|-- src/                 # Core Industrial AI and Digital Twin modules
+|-- tests/             # Automated API tests
+|-- README.md       # Project documentation
 
-â”œâ”€â”€ dashboard/    # Streamlit dashboard and API client
-
-â”œâ”€â”€ data/         # Project datasets
-
-â”œâ”€â”€ k8s/          # Kubernetes deployment manifests
-
-â”œâ”€â”€ models/       # Trained machine learning models
-
-â”œâ”€â”€ reports/      # Analysis and project reports
-
-â”œâ”€â”€ scripts/      # Utility and execution scripts
-
-â”œâ”€â”€ src/          # Core Industrial AI and Digital Twin modules
-
-â”œâ”€â”€ tests/        # Automated API tests
-
-â””â”€â”€ README.md     # Project documentation
 
 ```
 
