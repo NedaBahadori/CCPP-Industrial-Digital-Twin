@@ -1,0 +1,118 @@
+project:
+  name: "CCPP phase1 data Audit"
+  version: "1.0.0"
+
+
+phase2:
+  name: "Model Benchmarking & Tuning"
+  version: "2.0.0"
+  target_column: "PE"
+  test_size: 0.2
+  random_state: 42
+
+
+
+paths:
+  base_dir: "."
+  raw_data: "data/raw/Folds5x2_pp.xlsx"
+  reports_dir: "reports"
+  figures_dir: "reports/figures"
+  metrics_dir: "reports/metrics"
+  logs_dir: "reports/logs"
+  output_report: "reports/phase1_data_audit_report.json"
+
+
+  models_dir: "models"
+  best_model_path: "models/ccpp_best_pipeline.joblib"
+  model_metrics_report: "reports/metrics/model_evaluation_metrics.json"
+
+
+data_contract:
+  required_columns:
+    - "AT"
+    - "V"
+    - "AP"
+    - "RH"
+    - "PE"
+
+  features:
+    - "AT"
+    - "V"
+    - "AP"
+    - "RH"
+
+  target: "PE"
+
+  physical_ranges:
+    AT: [-30.0, 50.0]
+    V: [0.0, 80.0]
+    AP: [900.0, 1100.0]
+    RH: [0.0, 100.0]
+    PE: [0.0, 1000.0]
+
+  numeric_columns:
+    - "AT"
+    - "V"
+    - "AP"
+    - "RH"
+    - "PE"
+
+quality_rules:
+  duplicate_threshold: 0.01
+  missing_threshold: 0.05
+  outlier_zscore_threshold: 3.0
+  outlier_iqr_multiplier: 1.5
+  correlation_threshold: 0.7
+
+visualization:
+  dpi: 300
+  histogram_bins: 35
+  figsize_distribution: [16, 12]
+  figsize_boxplots: [20, 6]
+  figsize_heatmap: [8, 7]
+  figsize_lowess_per_plot: [5, 5]
+
+logging:
+  level: "INFO"
+  file_name: "phase1_audit.log"
+
+
+modeling:
+  test_size: 0.2
+  random_state: 42
+  cv_folds: 5
+  poly_degree: 2
+  include_bias: false
+  models:
+    baseline_dummy:
+      strategy: "mean"
+    linear_regression: {}
+    ridge:
+      alpha: 1.0
+    random_forest:
+      n_estimators: 100
+      max_depth: null
+      random_state: 42
+      n_jobs: -1
+    hist_gradient_boosting:
+      max_iter: 150
+      random_state: 42
+
+
+
+digital_twin:
+  warning_threshold_mw: 5.0
+  critical_threshold_mw: 12.0
+  physical_bounds:
+    AT: {min: 1.95, max: 37.11, unit: "°C"}
+    V: {min: 25.36, max: 81.56, unit: "cm Hg"}
+    AP: {min: 992.89, max: 1033.30, unit: "mbar"}
+    RH: {min: 25.56, max: 100.16, unit: "%"}
+
+
+
+
+
+
+
+

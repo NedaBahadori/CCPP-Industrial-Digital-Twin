@@ -1,0 +1,99 @@
+{
+  "project_name": "CCPP phase1 data Audit",
+  "version": "2.0.0",
+  "best_model_name": "Tuned_HistGradientBoosting",
+  "model_path": "C:\\Users\\Lenovo\\new-1405\\CCPP\\models\\ccpp_best_pipeline.joblib",
+  "input_features": [
+    "AT",
+    "V",
+    "AP",
+    "RH"
+  ],
+  "target_variable": "PE",
+  "train_samples": 7621,
+  "test_samples": 1906,
+  "feature_importances": {
+    "AT": 1.36513,
+    "V": 0.10974,
+    "AP": 0.02496,
+    "RH": 0.02017
+  },
+  "final_test_metrics": {
+    "model_name": "Tuned_HistGradientBoosting",
+    "test_rmse": 3.2236,
+    "test_mae": 2.2217,
+    "test_r2": 0.9646,
+    "test_mape_percent": 0.4912,
+    "test_max_error": 43.8777,
+    "residual_mean": 0.0134,
+    "residual_std": 3.2236
+  },
+  "benchmark_comparison": {
+    "dummy_baseline": {
+      "cv_rmse_mean": 17.013533154069492,
+      "cv_rmse_std": 0.0984509937980147,
+      "cv_mae_mean": 14.766707525583154,
+      "cv_r2_mean": -0.00065650247825495,
+      "test_mae": 14.973,
+      "test_rmse": 17.1433,
+      "test_r2": -0.0,
+      "test_mape_percent": 0.0329,
+      "test_max_error": 41.0124
+    },
+    "linear_regression": {
+      "cv_rmse_mean": 4.55244403734069,
+      "cv_rmse_std": 0.11959499128360512,
+      "cv_mae_mean": 3.627229039498798,
+      "cv_r2_mean": 0.9283197823632806,
+      "test_mae": 3.6215,
+      "test_rmse": 4.5875,
+      "test_r2": 0.9284,
+      "test_mape_percent": 0.008,
+      "test_max_error": 38.3579
+    },
+    "poly_ridge": {
+      "cv_rmse_mean": 4.246148126839172,
+      "cv_rmse_std": 0.11917405701669372,
+      "cv_mae_mean": 3.348994620703916,
+      "cv_r2_mean": 0.9376246916937513,
+      "test_mae": 3.4024,
+      "test_rmse": 4.346,
+      "test_r2": 0.9357,
+      "test_mape_percent": 0.0075,
+      "test_max_error": 41.9354
+    },
+    "random_forest": {
+      "cv_rmse_mean": 3.416313101893145,
+      "cv_rmse_std": 0.13225005709973187,
+      "cv_mae_mean": 2.454164910270639,
+      "cv_r2_mean": 0.9595832714011072,
+      "test_mae": 2.4174,
+      "test_rmse": 3.4494,
+      "test_r2": 0.9595,
+      "test_mape_percent": 0.0053,
+      "test_max_error": 41.6184
+    },
+    "extra_trees": {
+      "cv_rmse_mean": 3.439546099367811,
+      "cv_rmse_std": 0.12528822352928426,
+      "cv_mae_mean": 2.436335820257302,
+      "cv_r2_mean": 0.959037946287863,
+      "test_mae": 2.3838,
+      "test_rmse": 3.4265,
+      "test_r2": 0.9601,
+      "test_mape_percent": 0.0053,
+      "test_max_error": 41.0477
+    },
+    "hist_gradient_boosting": {
+      "cv_rmse_mean": 3.2928148160307984,
+      "cv_rmse_std": 0.11588144954011804,
+      "cv_mae_mean": 2.393491182650056,
+      "cv_r2_mean": 0.9624665831273965,
+      "test_mae": 2.4133,
+      "test_rmse": 3.3926,
+      "test_r2": 0.9608,
+      "test_mape_percent": 0.0053,
+      "test_max_error": 43.7715
+    }
+  }
+}

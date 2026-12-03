@@ -1,0 +1,57 @@
+version: "3.8"
+
+services:
+  ccpp-digital-twin:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: ccpp_digital_twin_service
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      - WEB_CONCURRENCY=2
+      - LOG_LEVEL=info
+      - ENV=production
+    deploy:
+      resources:
+        limits:
+          cpus: "2.0"
+          memory: 2048M
+        reservations:
+          cpus: "0.5"
+          memory: 512M
+    healthcheck:
+      test: ["CMD-SHELL", "python -c \"import urllib.request; urllib.request.urlopen('http://localhost:8000/health')\" || exit 1"]
+      interval: 20s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+    networks:
+      - industrial_network
+
+networks:
+  industrial_network:
+    driver: bridge
+
+
+services:
+  ccpp-dashboard:
+    build:
+      context: .
+      dockerfile: dashboard/Dockerfile.dashboard
+    restart: unless-stopped
+    environment:
+      CCPP_API_BASE_URL: "http://ccpp-digital-twin:8000"
+      # در صورت فعال بودن احراز هویت API، توکن را از Secret Manager تزریق کنید.
+      # CCPP_API_TOKEN: ...
+    ports:
+      # برای تست محلی؛ در استقرار واقعی بهتر است فقط reverse proxy دسترسی داشته باشد.
+      - "127.0.0.1:8501:8501"
+    depends_on:
+      ccpp-digital-twin:
+        condition: service_healthy
+    networks:
+      - industrial_network
+
+

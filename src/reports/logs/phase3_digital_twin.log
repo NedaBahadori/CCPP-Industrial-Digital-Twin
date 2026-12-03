@@ -1,0 +1,16 @@
+[2026-10-05 22:33:12,553] [ERROR] [CCPPDigitalTwinEngine]: Model artifact not found at models\ccpp_best_pipeline.joblib. Run Phase 2 first!
+[2026-10-11 21:34:31,089] [ERROR] [CCPPDigitalTwinEngine]: Model artifact not found at models\ccpp_best_pipeline.joblib. Run Phase 2 first!
+[2026-10-11 21:39:48,774] [ERROR] [CCPPDigitalTwinEngine]: Model artifact not found at models\ccpp_best_pipeline.joblib. Run Phase 2 first!
+[2026-10-11 21:41:33,447] [ERROR] [CCPPDigitalTwinEngine]: Model artifact not found at models\ccpp_best_pipeline.joblib. Run Phase 2 first!
+[2026-10-11 21:43:36,998] [ERROR] [CCPPDigitalTwinEngine]: Model artifact not found at models\ccpp_best_pipeline.joblib. Run Phase 2 first!
+[2026-10-11 22:15:05,121] [INFO] [CCPPDigitalTwinEngine]: Loaded ML Pipeline artifact from: models\ccpp_best_pipeline.joblib
+[2026-10-11 22:15:05,122] [INFO] [CCPPDigitalTwinEngine]: CCPP Digital Twin Engine initialized successfully.
+[2026-10-11 22:38:30,205] [ERROR] [CCPPDigitalTwinEngine]: Model artifact not found at models\ccpp_best_pipeline.joblib. Run Phase 2 first!
+[2026-10-11 22:40:45,565] [INFO] [CCPPDigitalTwinEngine]: Loaded ML Pipeline artifact from: models\ccpp_best_pipeline.joblib
+[2026-10-11 22:40:45,565] [INFO] [CCPPDigitalTwinEngine]: CCPP Digital Twin Engine initialized successfully.
+[2026-10-11 22:42:53,548] [INFO] [CCPPDigitalTwinEngine]: Loaded ML Pipeline artifact from: models\ccpp_best_pipeline.joblib
+[2026-10-11 22:42:53,550] [INFO] [CCPPDigitalTwinEngine]: CCPP Digital Twin Engine initialized successfully.
+[2026-10-11 22:43:29,679] [INFO] [CCPPDigitalTwinEngine]: Loaded ML Pipeline artifact from: models\ccpp_best_pipeline.joblib
+[2026-10-11 22:43:29,680] [INFO] [CCPPDigitalTwinEngine]: CCPP Digital Twin Engine initialized successfully.
+[2026-10-11 22:44:34,402] [INFO] [CCPPDigitalTwinEngine]: Loaded ML Pipeline artifact from: models\ccpp_best_pipeline.joblib
+[2026-10-11 22:44:34,403] [INFO] [CCPPDigitalTwinEngine]: CCPP Digital Twin Engine initialized successfully.

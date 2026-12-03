@@ -1,0 +1,62 @@
+## برای استقرار سازمانی روی کلاستر کوبرنتیز، با تنظیمات Rolling Update و Probeهای خودکار:
+
+
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: ccpp-digital-twin-deployment
+  labels:
+    app: ccpp-digital-twin
+spec:
+  replicas: 2
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxSurge: 1
+      maxUnavailable: 0
+  selector:
+    matchLabels:
+      app: ccpp-digital-twin
+  template:
+    metadata:
+      labels:
+        app: ccpp-digital-twin
+    spec:
+      containers:
+      - name: digital-twin-api
+        image: ccpp-digital-twin:latest
+        imagePullPolicy: IfNotPresent
+        ports:
+        - containerPort: 8000
+        resources:
+          requests:
+            memory: "512Mi"
+            cpu: "500m"
+          limits:
+            memory: "1536Mi"
+            cpu: "1500m"
+        livenessProbe:
+          httpGet:
+            path: /health
+            port: 8000
+          initialDelaySeconds: 15
+          periodSeconds: 20
+        readinessProbe:
+          httpGet:
+            path: /health
+            port: 8000
+          initialDelaySeconds: 5
+          periodSeconds: 10
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: ccpp-digital-twin-service
+spec:
+  type: ClusterIP
+  selector:
+    app: ccpp-digital-twin
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 8000

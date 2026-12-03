@@ -1,0 +1,241 @@
+2026-09-15 19:40:40,505 | INFO | CCPPModelTrainer | Loading raw dataset from data\raw\Folds5x2_pp.xlsx
+2026-09-15 19:57:38,536 | INFO | CCPPModelTrainer | Loading raw dataset from data\raw\Folds5x2_pp.xlsx
+2026-09-15 20:01:44,343 | INFO | CCPPModelTrainer | Loading raw dataset from data\raw\Folds5x2_pp.xlsx
+2026-09-17 08:22:20,746 | INFO | CCPPModelTrainer | Loading raw dataset from data\raw\Folds5x2_pp.xlsx
+2026-09-17 08:26:46,084 | INFO | CCPPModelTrainer | Loading raw dataset from data\raw\Folds5x2_pp.xlsx
+2026-09-17 08:29:33,051 | INFO | CCPPModelTrainer | Loading raw dataset from data\raw\Folds5x2_pp.xlsx
+2026-09-17 08:40:21,626 | INFO | CCPPModelTrainer | Loading raw dataset from C:\Users\Lenovo\new-1405\CCPP\data\raw\Folds5x2_pp.xlsx
+2026-09-17 08:42:11,191 | INFO | CCPPModelTrainer | Loading raw dataset from C:\Users\Lenovo\new-1405\CCPP\data\raw\Folds5x2_pp.xlsx
+2026-09-17 08:43:22,658 | INFO | CCPPModelTrainer | Loading raw dataset from C:\Users\Lenovo\new-1405\CCPP\data\raw\Folds5x2_pp.xlsx
+2026-09-17 08:43:24,049 | INFO | CCPPModelTrainer | Dataset shape after clean-up: (9527, 5)(dropped 41 duplicates)
+2026-09-17 08:43:24,434 | INFO | CCPPModelTrainer | Train set (7621 rows) and Test set (1906 rows) saved as parquet
+2026-09-17 08:43:24,435 | INFO | CCPPModelTrainer | Computing VIF for feature set...
+2026-09-17 08:43:24,566 | INFO | CCPPModelTrainer | VIF-AT: 5.8865
+2026-09-17 08:43:24,571 | INFO | CCPPModelTrainer | VIF-V: 3.8664
+2026-09-17 08:43:24,575 | INFO | CCPPModelTrainer | VIF-AP: 1.4567
+2026-09-17 08:43:24,580 | INFO | CCPPModelTrainer | VIF-RH: 1.7075
+2026-09-17 08:45:32,341 | INFO | CCPPModelTrainer | Loading raw dataset from C:\Users\Lenovo\new-1405\CCPP\data\raw\Folds5x2_pp.xlsx
+2026-09-17 08:45:32,862 | INFO | CCPPModelTrainer | Dataset shape after clean-up: (9527, 5)(dropped 41 duplicates)
+2026-09-17 08:45:32,878 | INFO | CCPPModelTrainer | Train set (7621 rows) and Test set (1906 rows) saved as parquet
+2026-09-17 08:45:32,879 | INFO | CCPPModelTrainer | Computing VIF for feature set...
+2026-09-17 08:45:32,882 | INFO | CCPPModelTrainer | VIF-AT: 5.8865
+2026-09-17 08:45:32,884 | INFO | CCPPModelTrainer | VIF-V: 3.8664
+2026-09-17 08:45:32,887 | INFO | CCPPModelTrainer | VIF-AP: 1.4567
+2026-09-17 08:45:32,889 | INFO | CCPPModelTrainer | VIF-RH: 1.7075
+2026-09-17 08:45:32,891 | INFO | CCPPModelTrainer | starting candidate models benchmark(CV=5)...
+2026-09-17 08:46:59,053 | INFO | CCPPModelTrainer | Loading raw dataset from C:\Users\Lenovo\new-1405\CCPP\data\raw\Folds5x2_pp.xlsx
+2026-09-17 08:47:00,360 | INFO | CCPPModelTrainer | Dataset shape after clean-up: (9527, 5)(dropped 41 duplicates)
+2026-09-17 08:47:00,388 | INFO | CCPPModelTrainer | Train set (7621 rows) and Test set (1906 rows) saved as parquet
+2026-09-17 08:47:00,389 | INFO | CCPPModelTrainer | Computing VIF for feature set...
+2026-09-17 08:47:00,394 | INFO | CCPPModelTrainer | VIF-AT: 5.8865
+2026-09-17 08:47:00,400 | INFO | CCPPModelTrainer | VIF-V: 3.8664
+2026-09-17 08:47:00,405 | INFO | CCPPModelTrainer | VIF-AP: 1.4567
+2026-09-17 08:47:00,410 | INFO | CCPPModelTrainer | VIF-RH: 1.7075
+2026-09-17 08:47:00,413 | INFO | CCPPModelTrainer | starting candidate models benchmark(CV=5)...
+2026-09-17 08:51:30,588 | INFO | CCPPModelTrainer | Loading raw dataset from C:\Users\Lenovo\new-1405\CCPP\data\raw\Folds5x2_pp.xlsx
+2026-09-17 08:51:31,725 | INFO | CCPPModelTrainer | Dataset shape after clean-up: (9527, 5)(dropped 41 duplicates)
+2026-09-17 08:51:31,754 | INFO | CCPPModelTrainer | Train set (7621 rows) and Test set (1906 rows) saved as parquet
+2026-09-17 08:51:31,756 | INFO | CCPPModelTrainer | Computing VIF for feature set...
+2026-09-17 08:51:31,762 | INFO | CCPPModelTrainer | VIF-AT: 5.8865
+2026-09-17 08:51:31,766 | INFO | CCPPModelTrainer | VIF-V: 3.8664
+2026-09-17 08:51:31,772 | INFO | CCPPModelTrainer | VIF-AP: 1.4567
+2026-09-17 08:51:31,777 | INFO | CCPPModelTrainer | VIF-RH: 1.7075
+2026-09-17 08:51:31,779 | INFO | CCPPModelTrainer | starting candidate models benchmark(CV=5)...
+2026-09-17 09:49:28,518 | INFO | CCPPModelTrainer | Loading raw dataset from C:\Users\Lenovo\new-1405\CCPP\data\raw\Folds5x2_pp.xlsx
+2026-09-17 09:49:29,750 | INFO | CCPPModelTrainer | Dataset shape after clean-up: (9527, 5)(dropped 41 duplicates)
+2026-09-17 09:49:29,780 | INFO | CCPPModelTrainer | Train set (7621 rows) and Test set (1906 rows) saved as parquet
+2026-09-17 09:49:29,781 | INFO | CCPPModelTrainer | Computing VIF for feature set...
+2026-09-17 09:49:29,786 | INFO | CCPPModelTrainer | VIF-AT: 5.8865
+2026-09-17 09:49:29,791 | INFO | CCPPModelTrainer | VIF-V: 3.8664
+2026-09-17 09:49:29,796 | INFO | CCPPModelTrainer | VIF-AP: 1.4567
+2026-09-17 09:49:29,801 | INFO | CCPPModelTrainer | VIF-RH: 1.7075
+2026-09-17 09:49:29,804 | INFO | CCPPModelTrainer | starting candidate models benchmark(CV=5)...
+2026-09-17 09:49:40,346 | INFO | CCPPModelTrainer | [dummy_baseline]-> Test_RMSE: 17.1433 | MAE : 14.9730 | R2: -0.0000
+2026-09-17 09:49:45,195 | INFO | CCPPModelTrainer | [linear_regression]-> Test_RMSE: 4.5875 | MAE : 3.6215 | R2: 0.9284
+2026-09-17 09:49:45,411 | INFO | CCPPModelTrainer | [poly_ridge]-> Test_RMSE: 4.3460 | MAE : 3.4024 | R2: 0.9357
+2026-09-17 09:49:52,370 | INFO | CCPPModelTrainer | [random_forest]-> Test_RMSE: 3.4494 | MAE : 2.4174 | R2: 0.9595
+2026-09-17 09:49:56,041 | INFO | CCPPModelTrainer | [extra_trees]-> Test_RMSE: 3.4265 | MAE : 2.3838 | R2: 0.9601
+2026-09-17 09:50:02,111 | INFO | CCPPModelTrainer | [hist_gradient_boosting]-> Test_RMSE: 3.3926 | MAE : 2.4133 | R2: 0.9608
+2026-09-17 09:50:02,146 | INFO | CCPPModelTrainer | tuning best ensemble model.
+2026-09-17 09:51:01,691 | INFO | CCPPModelTrainer | Loading raw dataset from C:\Users\Lenovo\new-1405\CCPP\data\raw\Folds5x2_pp.xlsx
+2026-09-17 09:51:02,847 | INFO | CCPPModelTrainer | Dataset shape after clean-up: (9527, 5)(dropped 41 duplicates)
+2026-09-17 09:51:02,876 | INFO | CCPPModelTrainer | Train set (7621 rows) and Test set (1906 rows) saved as parquet
+2026-09-17 09:51:02,878 | INFO | CCPPModelTrainer | Computing VIF for feature set...
+2026-09-17 09:51:02,884 | INFO | CCPPModelTrainer | VIF-AT: 5.8865
+2026-09-17 09:51:02,890 | INFO | CCPPModelTrainer | VIF-V: 3.8664
+2026-09-17 09:51:02,895 | INFO | CCPPModelTrainer | VIF-AP: 1.4567
+2026-09-17 09:51:02,900 | INFO | CCPPModelTrainer | VIF-RH: 1.7075
+2026-09-17 09:51:02,903 | INFO | CCPPModelTrainer | starting candidate models benchmark(CV=5)...
+2026-09-17 09:51:02,953 | INFO | CCPPModelTrainer | [dummy_baseline]-> Test_RMSE: 17.1433 | MAE : 14.9730 | R2: -0.0000
+2026-09-17 09:51:03,032 | INFO | CCPPModelTrainer | [linear_regression]-> Test_RMSE: 4.5875 | MAE : 3.6215 | R2: 0.9284
+2026-09-17 09:51:03,145 | INFO | CCPPModelTrainer | [poly_ridge]-> Test_RMSE: 4.3460 | MAE : 3.4024 | R2: 0.9357
+2026-09-17 09:51:10,600 | INFO | CCPPModelTrainer | [random_forest]-> Test_RMSE: 3.4494 | MAE : 2.4174 | R2: 0.9595
+2026-09-17 09:51:14,568 | INFO | CCPPModelTrainer | [extra_trees]-> Test_RMSE: 3.4265 | MAE : 2.3838 | R2: 0.9601
+2026-09-17 09:51:16,594 | INFO | CCPPModelTrainer | [hist_gradient_boosting]-> Test_RMSE: 3.3926 | MAE : 2.4133 | R2: 0.9608
+2026-09-17 09:51:16,637 | INFO | CCPPModelTrainer | tuning best ensemble model.
+2026-09-17 11:57:04,937 | INFO | CCPPModelTrainer | Loading raw dataset from C:\Users\Lenovo\new-1405\CCPP\data\raw\Folds5x2_pp.xlsx
+2026-09-17 11:57:05,502 | INFO | CCPPModelTrainer | Dataset shape after clean-up: (9527, 5)(dropped 41 duplicates)
+2026-09-17 11:57:05,519 | INFO | CCPPModelTrainer | Train set (7621 rows) and Test set (1906 rows) saved as parquet
+2026-09-17 11:57:05,520 | INFO | CCPPModelTrainer | Computing VIF for feature set...
+2026-09-17 11:57:05,523 | INFO | CCPPModelTrainer | VIF-AT: 5.8865
+2026-09-17 11:57:05,526 | INFO | CCPPModelTrainer | VIF-V: 3.8664
+2026-09-17 11:57:05,528 | INFO | CCPPModelTrainer | VIF-AP: 1.4567
+2026-09-17 11:57:05,531 | INFO | CCPPModelTrainer | VIF-RH: 1.7075
+2026-09-17 11:57:05,532 | INFO | CCPPModelTrainer | starting candidate models benchmark(CV=5)...
+2026-09-17 11:57:10,693 | INFO | CCPPModelTrainer | [dummy_baseline]-> Test_RMSE: 17.1433 | MAE : 14.9730 | R2: -0.0000
+2026-09-17 11:57:14,074 | INFO | CCPPModelTrainer | [linear_regression]-> Test_RMSE: 4.5875 | MAE : 3.6215 | R2: 0.9284
+2026-09-17 11:57:14,226 | INFO | CCPPModelTrainer | [poly_ridge]-> Test_RMSE: 4.3460 | MAE : 3.4024 | R2: 0.9357
+2026-09-17 11:57:21,075 | INFO | CCPPModelTrainer | [random_forest]-> Test_RMSE: 3.4494 | MAE : 2.4174 | R2: 0.9595
+2026-09-17 11:57:24,545 | INFO | CCPPModelTrainer | [extra_trees]-> Test_RMSE: 3.4265 | MAE : 2.3838 | R2: 0.9601
+2026-09-17 11:57:25,873 | INFO | CCPPModelTrainer | [hist_gradient_boosting]-> Test_RMSE: 3.3926 | MAE : 2.4133 | R2: 0.9608
+2026-09-17 11:57:25,890 | INFO | CCPPModelTrainer | tuning best ensemble model.
+2026-09-17 11:57:49,109 | INFO | CCPPModelTrainer | Tuning complete. Best_params:{'regressor__l2_regularization': np.float64(0.6842330265121569), 'regressor__learning_rate': np.float64(0.09803049874792026), 'regressor__max_iter': 298, 'regressor__max_leaf_nodes': 58, 'regressor__min_samples_leaf': 17}
+2026-09-17 11:57:49,110 | INFO | CCPPModelTrainer | Running model diagnostics and generating visualizations...
+2026-09-17 11:57:52,180 | INFO | CCPPModelTrainer | Production pipeline saved to C:\Users\Lenovo\new-1405\CCPP\models\ccpp_best_pipeline.joblib
+2026-09-17 12:49:54,521 | INFO | CCPPModelTrainer | Loading raw dataset from C:\Users\Lenovo\new-1405\CCPP\data\raw\Folds5x2_pp.xlsx
+2026-09-17 12:49:55,108 | INFO | CCPPModelTrainer | Dataset shape after clean-up: (9527, 5)(dropped 41 duplicates)
+2026-09-17 12:49:55,125 | INFO | CCPPModelTrainer | Train set (7621 rows) and Test set (1906 rows) saved as parquet
+2026-09-17 12:49:55,126 | INFO | CCPPModelTrainer | Computing VIF for feature set...
+2026-09-17 12:49:55,129 | INFO | CCPPModelTrainer | VIF-AT: 5.8865
+2026-09-17 12:49:55,132 | INFO | CCPPModelTrainer | VIF-V: 3.8664
+2026-09-17 12:49:55,135 | INFO | CCPPModelTrainer | VIF-AP: 1.4567
+2026-09-17 12:49:55,138 | INFO | CCPPModelTrainer | VIF-RH: 1.7075
+2026-09-17 12:49:55,140 | INFO | CCPPModelTrainer | starting candidate models benchmark(CV=5)...
+2026-09-17 12:50:02,225 | INFO | CCPPModelTrainer | [dummy_baseline]-> Test_RMSE: 17.1433 | MAE : 14.9730 | R2: -0.0000
+2026-09-17 12:50:06,863 | INFO | CCPPModelTrainer | [linear_regression]-> Test_RMSE: 4.5875 | MAE : 3.6215 | R2: 0.9284
+2026-09-17 12:50:07,091 | INFO | CCPPModelTrainer | [poly_ridge]-> Test_RMSE: 4.3460 | MAE : 3.4024 | R2: 0.9357
+2026-09-17 12:50:14,039 | INFO | CCPPModelTrainer | [random_forest]-> Test_RMSE: 3.4494 | MAE : 2.4174 | R2: 0.9595
+2026-09-17 12:50:17,643 | INFO | CCPPModelTrainer | [extra_trees]-> Test_RMSE: 3.4265 | MAE : 2.3838 | R2: 0.9601
+2026-09-17 12:50:19,515 | INFO | CCPPModelTrainer | [hist_gradient_boosting]-> Test_RMSE: 3.3926 | MAE : 2.4133 | R2: 0.9608
+2026-09-17 12:50:19,557 | INFO | CCPPModelTrainer | tuning best ensemble model.
+2026-09-17 12:50:43,224 | INFO | CCPPModelTrainer | Tuning complete. Best_params:{'regressor__l2_regularization': np.float64(0.6842330265121569), 'regressor__learning_rate': np.float64(0.09803049874792026), 'regressor__max_iter': 298, 'regressor__max_leaf_nodes': 58, 'regressor__min_samples_leaf': 17}
+2026-09-17 12:50:43,226 | INFO | CCPPModelTrainer | Running model diagnostics and generating visualizations...
+2026-09-17 12:50:47,413 | INFO | CCPPModelTrainer | Production pipeline saved to C:\Users\Lenovo\new-1405\CCPP\models\ccpp_best_pipeline.joblib
+2026-09-17 12:50:47,416 | INFO | CCPPModelTrainer | Model card & metrics saved successfully.
+2026-09-17 12:50:47,417 | INFO | CCPPModelTrainer | Phase 2 Pipeline finished successfully.
+2026-09-17 12:55:53,118 | INFO | CCPPModelTrainer | Loading raw dataset from C:\Users\Lenovo\new-1405\CCPP\data\raw\Folds5x2_pp.xlsx
+2026-09-17 12:55:53,639 | INFO | CCPPModelTrainer | Dataset shape after clean-up: (9527, 5)(dropped 41 duplicates)
+2026-09-17 12:55:53,655 | INFO | CCPPModelTrainer | Train set (7621 rows) and Test set (1906 rows) saved as parquet
+2026-09-17 12:55:53,656 | INFO | CCPPModelTrainer | Computing VIF for feature set...
+2026-09-17 12:55:53,659 | INFO | CCPPModelTrainer | VIF-AT: 5.8865
+2026-09-17 12:55:53,661 | INFO | CCPPModelTrainer | VIF-V: 3.8664
+2026-09-17 12:55:53,664 | INFO | CCPPModelTrainer | VIF-AP: 1.4567
+2026-09-17 12:55:53,666 | INFO | CCPPModelTrainer | VIF-RH: 1.7075
+2026-09-17 12:55:53,668 | INFO | CCPPModelTrainer | starting candidate models benchmark(CV=5)...
+2026-09-17 12:56:00,799 | INFO | CCPPModelTrainer | [dummy_baseline]-> Test_RMSE: 17.1433 | MAE : 14.9730 | R2: -0.0000
+2026-09-17 12:56:05,622 | INFO | CCPPModelTrainer | [linear_regression]-> Test_RMSE: 4.5875 | MAE : 3.6215 | R2: 0.9284
+2026-09-17 12:56:05,851 | INFO | CCPPModelTrainer | [poly_ridge]-> Test_RMSE: 4.3460 | MAE : 3.4024 | R2: 0.9357
+2026-09-17 12:56:12,927 | INFO | CCPPModelTrainer | [random_forest]-> Test_RMSE: 3.4494 | MAE : 2.4174 | R2: 0.9595
+2026-09-17 12:56:16,378 | INFO | CCPPModelTrainer | [extra_trees]-> Test_RMSE: 3.4265 | MAE : 2.3838 | R2: 0.9601
+2026-09-17 12:56:17,882 | INFO | CCPPModelTrainer | [hist_gradient_boosting]-> Test_RMSE: 3.3926 | MAE : 2.4133 | R2: 0.9608
+2026-09-17 12:56:17,917 | INFO | CCPPModelTrainer | tuning best ensemble model.
+2026-09-17 12:56:42,354 | INFO | CCPPModelTrainer | Tuning complete. Best_params:{'regressor__l2_regularization': np.float64(0.6842330265121569), 'regressor__learning_rate': np.float64(0.09803049874792026), 'regressor__max_iter': 298, 'regressor__max_leaf_nodes': 58, 'regressor__min_samples_leaf': 17}
+2026-09-17 12:56:42,356 | INFO | CCPPModelTrainer | Running model diagnostics and generating visualizations...
+2026-09-17 12:56:45,155 | INFO | CCPPModelTrainer | Production pipeline saved to C:\Users\Lenovo\new-1405\CCPP\models\ccpp_best_pipeline.joblib
+2026-09-17 12:56:45,158 | INFO | CCPPModelTrainer | Model card & metrics saved successfully.
+2026-09-17 12:56:45,160 | INFO | CCPPModelTrainer | Phase 2 Pipeline finished successfully.
+2026-09-17 12:59:31,641 | INFO | CCPPModelTrainer | Loading raw dataset from C:\Users\Lenovo\new-1405\CCPP\data\raw\Folds5x2_pp.xlsx
+2026-09-17 12:59:32,568 | INFO | CCPPModelTrainer | Dataset shape after clean-up: (9527, 5)(dropped 41 duplicates)
+2026-09-17 12:59:32,596 | INFO | CCPPModelTrainer | Train set (7621 rows) and Test set (1906 rows) saved as parquet
+2026-09-17 12:59:32,598 | INFO | CCPPModelTrainer | Computing VIF for feature set...
+2026-09-17 12:59:32,603 | INFO | CCPPModelTrainer | VIF-AT: 5.8865
+2026-09-17 12:59:32,609 | INFO | CCPPModelTrainer | VIF-V: 3.8664
+2026-09-17 12:59:32,614 | INFO | CCPPModelTrainer | VIF-AP: 1.4567
+2026-09-17 12:59:32,618 | INFO | CCPPModelTrainer | VIF-RH: 1.7075
+2026-09-17 12:59:32,621 | INFO | CCPPModelTrainer | starting candidate models benchmark(CV=5)...
+2026-09-17 12:59:32,684 | INFO | CCPPModelTrainer | [dummy_baseline]-> Test_RMSE: 17.1433 | MAE : 14.9730 | R2: -0.0000
+2026-09-17 12:59:32,753 | INFO | CCPPModelTrainer | [linear_regression]-> Test_RMSE: 4.5875 | MAE : 3.6215 | R2: 0.9284
+2026-09-17 12:59:32,846 | INFO | CCPPModelTrainer | [poly_ridge]-> Test_RMSE: 4.3460 | MAE : 3.4024 | R2: 0.9357
+2026-09-17 12:59:39,422 | INFO | CCPPModelTrainer | [random_forest]-> Test_RMSE: 3.4494 | MAE : 2.4174 | R2: 0.9595
+2026-09-17 12:59:42,759 | INFO | CCPPModelTrainer | [extra_trees]-> Test_RMSE: 3.4265 | MAE : 2.3838 | R2: 0.9601
+2026-09-17 12:59:44,589 | INFO | CCPPModelTrainer | [hist_gradient_boosting]-> Test_RMSE: 3.3926 | MAE : 2.4133 | R2: 0.9608
+2026-09-17 12:59:44,633 | INFO | CCPPModelTrainer | tuning best ensemble model.
+2026-09-17 13:00:08,481 | INFO | CCPPModelTrainer | Tuning complete. Best_params:{'regressor__l2_regularization': np.float64(0.6842330265121569), 'regressor__learning_rate': np.float64(0.09803049874792026), 'regressor__max_iter': 298, 'regressor__max_leaf_nodes': 58, 'regressor__min_samples_leaf': 17}
+2026-09-17 13:00:08,483 | INFO | CCPPModelTrainer | Running model diagnostics and generating visualizations...
+2026-09-17 13:00:11,342 | INFO | CCPPModelTrainer | Production pipeline saved to C:\Users\Lenovo\new-1405\CCPP\models\ccpp_best_pipeline.joblib
+2026-09-17 13:00:11,345 | INFO | CCPPModelTrainer | Model card & metrics saved successfully.
+2026-09-17 13:00:11,347 | INFO | CCPPModelTrainer | Phase 2 Pipeline finished successfully.
+2026-09-17 13:06:21,820 | INFO | CCPPModelTrainer | Loading raw dataset from C:\Users\Lenovo\new-1405\CCPP\data\raw\Folds5x2_pp.xlsx
+2026-09-17 13:06:22,549 | INFO | CCPPModelTrainer | Dataset shape after clean-up: (9527, 5)(dropped 41 duplicates)
+2026-09-17 13:06:22,565 | INFO | CCPPModelTrainer | Train set (7621 rows) and Test set (1906 rows) saved as parquet
+2026-09-17 13:06:22,566 | INFO | CCPPModelTrainer | Computing VIF for feature set...
+2026-09-17 13:06:22,569 | INFO | CCPPModelTrainer | VIF-AT: 5.8865
+2026-09-17 13:06:22,571 | INFO | CCPPModelTrainer | VIF-V: 3.8664
+2026-09-17 13:06:22,574 | INFO | CCPPModelTrainer | VIF-AP: 1.4567
+2026-09-17 13:06:22,577 | INFO | CCPPModelTrainer | VIF-RH: 1.7075
+2026-09-17 13:06:22,579 | INFO | CCPPModelTrainer | starting candidate models benchmark(CV=5)...
+2026-09-17 13:06:30,085 | INFO | CCPPModelTrainer | [dummy_baseline]-> Test_RMSE: 17.1433 | MAE : 14.9730 | R2: -0.0000
+2026-09-17 13:06:34,719 | INFO | CCPPModelTrainer | [linear_regression]-> Test_RMSE: 4.5875 | MAE : 3.6215 | R2: 0.9284
+2026-09-17 13:06:34,951 | INFO | CCPPModelTrainer | [poly_ridge]-> Test_RMSE: 4.3460 | MAE : 3.4024 | R2: 0.9357
+2026-09-17 13:06:41,604 | INFO | CCPPModelTrainer | [random_forest]-> Test_RMSE: 3.4494 | MAE : 2.4174 | R2: 0.9595
+2026-09-17 13:06:45,327 | INFO | CCPPModelTrainer | [extra_trees]-> Test_RMSE: 3.4265 | MAE : 2.3838 | R2: 0.9601
+2026-09-17 13:06:47,117 | INFO | CCPPModelTrainer | [hist_gradient_boosting]-> Test_RMSE: 3.3926 | MAE : 2.4133 | R2: 0.9608
+2026-09-17 13:06:47,156 | INFO | CCPPModelTrainer | tuning best ensemble model.
+2026-09-17 13:07:10,907 | INFO | CCPPModelTrainer | Tuning complete. Best_params:{'regressor__l2_regularization': np.float64(0.6842330265121569), 'regressor__learning_rate': np.float64(0.09803049874792026), 'regressor__max_iter': 298, 'regressor__max_leaf_nodes': 58, 'regressor__min_samples_leaf': 17}
+2026-09-17 13:07:10,909 | INFO | CCPPModelTrainer | Running model diagnostics and generating visualizations...
+2026-09-17 13:07:13,883 | INFO | CCPPModelTrainer | Production pipeline saved to C:\Users\Lenovo\new-1405\CCPP\models\ccpp_best_pipeline.joblib
+2026-09-17 13:07:13,886 | INFO | CCPPModelTrainer | Model card & metrics saved successfully.
+2026-09-17 13:07:13,887 | INFO | CCPPModelTrainer | Phase 2 Pipeline finished successfully.
+2026-09-17 13:08:26,178 | INFO | CCPPModelTrainer | Loading raw dataset from C:\Users\Lenovo\new-1405\CCPP\data\raw\Folds5x2_pp.xlsx
+2026-09-17 13:08:26,695 | INFO | CCPPModelTrainer | Dataset shape after clean-up: (9527, 5)(dropped 41 duplicates)
+2026-09-17 13:08:26,711 | INFO | CCPPModelTrainer | Train set (7621 rows) and Test set (1906 rows) saved as parquet
+2026-09-17 13:08:26,712 | INFO | CCPPModelTrainer | Computing VIF for feature set...
+2026-09-17 13:08:26,716 | INFO | CCPPModelTrainer | VIF-AT: 5.8865
+2026-09-17 13:08:26,719 | INFO | CCPPModelTrainer | VIF-V: 3.8664
+2026-09-17 13:08:26,723 | INFO | CCPPModelTrainer | VIF-AP: 1.4567
+2026-09-17 13:08:26,725 | INFO | CCPPModelTrainer | VIF-RH: 1.7075
+2026-09-17 13:08:26,726 | INFO | CCPPModelTrainer | starting candidate models benchmark(CV=5)...
+2026-09-17 13:08:26,757 | INFO | CCPPModelTrainer | [dummy_baseline]-> Test_RMSE: 17.1433 | MAE : 14.9730 | R2: -0.0000
+2026-09-17 13:08:26,820 | INFO | CCPPModelTrainer | [linear_regression]-> Test_RMSE: 4.5875 | MAE : 3.6215 | R2: 0.9284
+2026-09-17 13:08:26,900 | INFO | CCPPModelTrainer | [poly_ridge]-> Test_RMSE: 4.3460 | MAE : 3.4024 | R2: 0.9357
+2026-09-17 13:08:33,263 | INFO | CCPPModelTrainer | [random_forest]-> Test_RMSE: 3.4494 | MAE : 2.4174 | R2: 0.9595
+2026-09-17 13:08:36,800 | INFO | CCPPModelTrainer | [extra_trees]-> Test_RMSE: 3.4265 | MAE : 2.3838 | R2: 0.9601
+2026-09-17 13:08:38,561 | INFO | CCPPModelTrainer | [hist_gradient_boosting]-> Test_RMSE: 3.3926 | MAE : 2.4133 | R2: 0.9608
+2026-09-17 13:08:38,601 | INFO | CCPPModelTrainer | tuning best ensemble model.
+2026-09-17 13:09:01,980 | INFO | CCPPModelTrainer | Tuning complete. Best_params:{'regressor__l2_regularization': np.float64(0.6842330265121569), 'regressor__learning_rate': np.float64(0.09803049874792026), 'regressor__max_iter': 298, 'regressor__max_leaf_nodes': 58, 'regressor__min_samples_leaf': 17}
+2026-09-17 13:09:01,982 | INFO | CCPPModelTrainer | Running model diagnostics and generating visualizations...
+2026-09-17 13:09:04,461 | INFO | CCPPModelTrainer | Production pipeline saved to C:\Users\Lenovo\new-1405\CCPP\models\ccpp_best_pipeline.joblib
+2026-09-17 13:09:04,464 | INFO | CCPPModelTrainer | Model card & metrics saved successfully.
+2026-09-17 13:09:04,466 | INFO | CCPPModelTrainer | Phase 2 Pipeline finished successfully.
+2026-09-17 13:10:48,119 | INFO | CCPPModelTrainer | Loading raw dataset from C:\Users\Lenovo\new-1405\CCPP\data\raw\Folds5x2_pp.xlsx
+2026-09-17 13:10:49,253 | INFO | CCPPModelTrainer | Dataset shape after clean-up: (9527, 5)(dropped 41 duplicates)
+2026-09-17 13:10:49,284 | INFO | CCPPModelTrainer | Train set (7621 rows) and Test set (1906 rows) saved as parquet
+2026-09-17 13:10:49,285 | INFO | CCPPModelTrainer | Computing VIF for feature set...
+2026-09-17 13:10:49,291 | INFO | CCPPModelTrainer | VIF-AT: 5.8865
+2026-09-17 13:10:49,296 | INFO | CCPPModelTrainer | VIF-V: 3.8664
+2026-09-17 13:10:49,301 | INFO | CCPPModelTrainer | VIF-AP: 1.4567
+2026-09-17 13:10:49,306 | INFO | CCPPModelTrainer | VIF-RH: 1.7075
+2026-09-17 13:10:49,309 | INFO | CCPPModelTrainer | starting candidate models benchmark(CV=5)...
+2026-09-17 13:10:49,361 | INFO | CCPPModelTrainer | [dummy_baseline]-> Test_RMSE: 17.1433 | MAE : 14.9730 | R2: -0.0000
+2026-09-17 13:10:49,426 | INFO | CCPPModelTrainer | [linear_regression]-> Test_RMSE: 4.5875 | MAE : 3.6215 | R2: 0.9284
+2026-09-17 13:10:49,507 | INFO | CCPPModelTrainer | [poly_ridge]-> Test_RMSE: 4.3460 | MAE : 3.4024 | R2: 0.9357
+2026-09-17 13:10:55,887 | INFO | CCPPModelTrainer | [random_forest]-> Test_RMSE: 3.4494 | MAE : 2.4174 | R2: 0.9595
+2026-09-17 13:10:59,281 | INFO | CCPPModelTrainer | [extra_trees]-> Test_RMSE: 3.4265 | MAE : 2.3838 | R2: 0.9601
+2026-09-17 13:11:01,247 | INFO | CCPPModelTrainer | [hist_gradient_boosting]-> Test_RMSE: 3.3926 | MAE : 2.4133 | R2: 0.9608
+2026-09-17 13:11:01,280 | INFO | CCPPModelTrainer | tuning best ensemble model.
+2026-09-17 13:11:24,885 | INFO | CCPPModelTrainer | Tuning complete. Best_params:{'regressor__l2_regularization': np.float64(0.6842330265121569), 'regressor__learning_rate': np.float64(0.09803049874792026), 'regressor__max_iter': 298, 'regressor__max_leaf_nodes': 58, 'regressor__min_samples_leaf': 17}
+2026-09-17 13:11:24,886 | INFO | CCPPModelTrainer | Running model diagnostics and generating visualizations...
+2026-09-17 13:11:27,845 | INFO | CCPPModelTrainer | Production pipeline saved to C:\Users\Lenovo\new-1405\CCPP\models\ccpp_best_pipeline.joblib
+2026-09-17 13:11:27,848 | INFO | CCPPModelTrainer | Model card & metrics saved successfully.
+2026-09-17 13:11:27,849 | INFO | CCPPModelTrainer | Phase 2 Pipeline finished successfully.
+2026-09-17 13:14:10,461 | INFO | CCPPModelTrainer | Loading raw dataset from C:\Users\Lenovo\new-1405\CCPP\data\raw\Folds5x2_pp.xlsx
+2026-09-17 13:14:11,063 | INFO | CCPPModelTrainer | Dataset shape after clean-up: (9527, 5)(dropped 41 duplicates)
+2026-09-17 13:14:11,080 | INFO | CCPPModelTrainer | Train set (7621 rows) and Test set (1906 rows) saved as parquet
+2026-09-17 13:14:11,081 | INFO | CCPPModelTrainer | Computing VIF for feature set...
+2026-09-17 13:14:11,085 | INFO | CCPPModelTrainer | VIF-AT: 5.8865
+2026-09-17 13:14:11,087 | INFO | CCPPModelTrainer | VIF-V: 3.8664
+2026-09-17 13:14:11,089 | INFO | CCPPModelTrainer | VIF-AP: 1.4567
+2026-09-17 13:14:11,092 | INFO | CCPPModelTrainer | VIF-RH: 1.7075
+2026-09-17 13:14:11,093 | INFO | CCPPModelTrainer | starting candidate models benchmark(CV=5)...
+2026-09-17 13:14:11,125 | INFO | CCPPModelTrainer | [dummy_baseline]-> Test_RMSE: 17.1433 | MAE : 14.9730 | R2: -0.0000
+2026-09-17 13:14:11,170 | INFO | CCPPModelTrainer | [linear_regression]-> Test_RMSE: 4.5875 | MAE : 3.6215 | R2: 0.9284
+2026-09-17 13:14:11,219 | INFO | CCPPModelTrainer | [poly_ridge]-> Test_RMSE: 4.3460 | MAE : 3.4024 | R2: 0.9357
+2026-09-17 13:14:18,014 | INFO | CCPPModelTrainer | [random_forest]-> Test_RMSE: 3.4494 | MAE : 2.4174 | R2: 0.9595
+2026-09-17 13:14:21,671 | INFO | CCPPModelTrainer | [extra_trees]-> Test_RMSE: 3.4265 | MAE : 2.3838 | R2: 0.9601
+2026-09-17 13:14:23,206 | INFO | CCPPModelTrainer | [hist_gradient_boosting]-> Test_RMSE: 3.3926 | MAE : 2.4133 | R2: 0.9608
+2026-09-17 13:14:23,247 | INFO | CCPPModelTrainer | tuning best ensemble model.
+2026-09-17 13:14:46,813 | INFO | CCPPModelTrainer | Tuning complete. Best_params:{'regressor__l2_regularization': np.float64(0.6842330265121569), 'regressor__learning_rate': np.float64(0.09803049874792026), 'regressor__max_iter': 298, 'regressor__max_leaf_nodes': 58, 'regressor__min_samples_leaf': 17}
+2026-09-17 13:14:46,815 | INFO | CCPPModelTrainer | Running model diagnostics and generating visualizations...
+2026-09-17 13:14:50,022 | INFO | CCPPModelTrainer | Production pipeline saved to C:\Users\Lenovo\new-1405\CCPP\models\ccpp_best_pipeline.joblib
+2026-09-17 13:14:50,025 | INFO | CCPPModelTrainer | Model card & metrics saved successfully.
+2026-09-17 13:14:50,026 | INFO | CCPPModelTrainer | Phase 2 Pipeline finished successfully.

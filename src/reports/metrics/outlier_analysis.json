@@ -1,0 +1,32 @@
+{
+  "AT": {
+    "zscore_outliers": 0,
+    "iqr_outliers": 0,
+    "iqr_lower_bound": -4.804999999999998,
+    "iqr_upper_bound": 44.035
+  },
+  "V": {
+    "zscore_outliers": 0,
+    "iqr_outliers": 0,
+    "iqr_lower_bound": 4.539999999999999,
+    "iqr_upper_bound": 103.74000000000001
+  },
+  "AP": {
+    "zscore_outliers": 51,
+    "iqr_outliers": 88,
+    "iqr_lower_bound": 996.8600000000001,
+    "iqr_upper_bound": 1029.5
+  },
+  "RH": {
+    "zscore_outliers": 7,
+    "iqr_outliers": 12,
+    "iqr_lower_bound": 31.073750000000004,
+    "iqr_upper_bound": 117.08375
+  },
+  "PE": {
+    "zscore_outliers": 0,
+    "iqr_outliers": 0,
+    "iqr_lower_bound": 396.73,
+    "iqr_upper_bound": 511.45000000000005
+  }
+}
